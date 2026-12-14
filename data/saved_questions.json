@@ -1,0 +1,54 @@
+{
+  "chinook": [
+    {
+      "id": "ch_1",
+      "title": "Top 5 Countries by Revenue",
+      "question": "Which 5 countries generate the highest total invoice revenue?",
+      "cadence": "Weekly"
+    },
+    {
+      "id": "ch_2",
+      "title": "Revenue by Music Genre",
+      "question": "Show total track sales revenue by music genre, ranked highest to lowest.",
+      "cadence": "Monthly"
+    },
+    {
+      "id": "ch_3",
+      "title": "Top 10 Customers",
+      "question": "Who are our top 10 customers by total spending?",
+      "cadence": "Weekly"
+    },
+    {
+      "id": "ch_4",
+      "title": "Monthly Revenue Trend (2024)",
+      "question": "Show monthly invoice revenue trend for the year 2024.",
+      "cadence": "Daily"
+    }
+  ],
+  "ecommerce": [
+    {
+      "id": "ec_1",
+      "title": "Net Revenue by Region",
+      "question": "What is net revenue by customer region for completed orders?",
+      "cadence": "Weekly"
+    },
+    {
+      "id": "ec_2",
+      "title": "Monthly Net Revenue Trend (2025)",
+      "question": "Show monthly net revenue trend for 2025.",
+      "cadence": "Daily"
+    },
+    {
+      "id": "ec_3",
+      "title": "Top 8 Products by Revenue",
+      "question": "Which 8 products generated the highest product revenue?",
+      "cadence": "Weekly"
+    },
+    {
+      "id": "ec_4",
+      "title": "Order Status Breakdown",
+      "question": "How many orders and how much total amount are in each order status?",
+      "cadence": "Daily"
+    }
+  ]
+}

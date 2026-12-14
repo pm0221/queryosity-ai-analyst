@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/audit.db
+data/uploads/
+.pytest_cache/
+.DS_Store

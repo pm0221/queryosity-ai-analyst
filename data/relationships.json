@@ -1,0 +1,192 @@
+{
+  "ecommerce": [
+    {
+      "id": "rel_ecommerce_1",
+      "from_table": "order_items",
+      "from_col": "product_id",
+      "to_table": "products",
+      "to_col": "id",
+      "cardinality": "Many-to-One",
+      "note": "order_items.product_id references products.id",
+      "source": "detected"
+    },
+    {
+      "id": "rel_ecommerce_2",
+      "from_table": "order_items",
+      "from_col": "order_id",
+      "to_table": "orders",
+      "to_col": "id",
+      "cardinality": "Many-to-One",
+      "note": "order_items.order_id references orders.id",
+      "source": "detected"
+    },
+    {
+      "id": "rel_ecommerce_3",
+      "from_table": "orders",
+      "from_col": "customer_id",
+      "to_table": "customers",
+      "to_col": "id",
+      "cardinality": "Many-to-One",
+      "note": "orders.customer_id references customers.id",
+      "source": "detected"
+    },
+    {
+      "id": "rel_ecommerce_4",
+      "from_table": "reviews",
+      "from_col": "customer_id",
+      "to_table": "customers",
+      "to_col": "id",
+      "cardinality": "Many-to-One",
+      "note": "reviews.customer_id references customers.id",
+      "source": "detected"
+    },
+    {
+      "id": "rel_ecommerce_5",
+      "from_table": "reviews",
+      "from_col": "product_id",
+      "to_table": "products",
+      "to_col": "id",
+      "cardinality": "Many-to-One",
+      "note": "reviews.product_id references products.id",
+      "source": "detected"
+    }
+  ],
+  "chinook": [
+    {
+      "id": "rel_chinook_1",
+      "from_table": "Album",
+      "from_col": "ArtistId",
+      "to_table": "Artist",
+      "to_col": "ArtistId",
+      "cardinality": "Many-to-One",
+      "note": "Album.ArtistId references Artist.ArtistId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_2",
+      "from_table": "Customer",
+      "from_col": "SupportRepId",
+      "to_table": "Employee",
+      "to_col": "EmployeeId",
+      "cardinality": "Many-to-One",
+      "note": "Customer.SupportRepId references Employee.EmployeeId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_3",
+      "from_table": "Employee",
+      "from_col": "ReportsTo",
+      "to_table": "Employee",
+      "to_col": "EmployeeId",
+      "cardinality": "Many-to-One",
+      "note": "Employee.ReportsTo references Employee.EmployeeId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_4",
+      "from_table": "Invoice",
+      "from_col": "CustomerId",
+      "to_table": "Customer",
+      "to_col": "CustomerId",
+      "cardinality": "Many-to-One",
+      "note": "Invoice.CustomerId references Customer.CustomerId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_5",
+      "from_table": "InvoiceLine",
+      "from_col": "TrackId",
+      "to_table": "Track",
+      "to_col": "TrackId",
+      "cardinality": "Many-to-One",
+      "note": "InvoiceLine.TrackId references Track.TrackId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_6",
+      "from_table": "InvoiceLine",
+      "from_col": "InvoiceId",
+      "to_table": "Invoice",
+      "to_col": "InvoiceId",
+      "cardinality": "Many-to-One",
+      "note": "InvoiceLine.InvoiceId references Invoice.InvoiceId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_7",
+      "from_table": "PlaylistTrack",
+      "from_col": "TrackId",
+      "to_table": "Track",
+      "to_col": "TrackId",
+      "cardinality": "Many-to-One",
+      "note": "PlaylistTrack.TrackId references Track.TrackId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_8",
+      "from_table": "PlaylistTrack",
+      "from_col": "PlaylistId",
+      "to_table": "Playlist",
+      "to_col": "PlaylistId",
+      "cardinality": "Many-to-One",
+      "note": "PlaylistTrack.PlaylistId references Playlist.PlaylistId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_9",
+      "from_table": "Track",
+      "from_col": "MediaTypeId",
+      "to_table": "MediaType",
+      "to_col": "MediaTypeId",
+      "cardinality": "Many-to-One",
+      "note": "Track.MediaTypeId references MediaType.MediaTypeId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_10",
+      "from_table": "Track",
+      "from_col": "GenreId",
+      "to_table": "Genre",
+      "to_col": "GenreId",
+      "cardinality": "Many-to-One",
+      "note": "Track.GenreId references Genre.GenreId",
+      "source": "detected"
+    },
+    {
+      "id": "rel_chinook_11",
+      "from_table": "Track",
+      "from_col": "AlbumId",
+      "to_table": "Album",
+      "to_col": "AlbumId",
+      "cardinality": "Many-to-One",
+      "note": "Track.AlbumId references Album.AlbumId",
+      "source": "detected"
+    }
+  ],
+  "csv_29c95f124d": [],
+  "csv_ee1cf04251": [],
+  "csv_7c4b42e1e1": [],
+  "csv_27a13c983e": [],
+  "csv_541a53b871": [
+    {
+      "id": "rel_csv_541a53b871_1_1797239361",
+      "from_table": "olist_orders_dataset",
+      "from_col": "customer_id",
+      "to_table": "olist_customers_dataset",
+      "to_col": "customer_id",
+      "cardinality": "Many-to-One",
+      "note": "Each order links to a single customer",
+      "source": "custom"
+    },
+    {
+      "id": "rel_csv_541a53b871_2_1797239436",
+      "from_table": "olist_order_items_dataset",
+      "from_col": "product_id",
+      "to_table": "olist_products_dataset",
+      "to_col": "product_id",
+      "cardinality": "One-to-One",
+      "note": "olist_order_items_dataset.product_id connects to olist_products_dataset.product_id",
+      "source": "custom"
+    }
+  ]
+}

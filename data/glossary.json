@@ -1,0 +1,20 @@
+{
+  "chinook": {
+    "Revenue / Sales": "SUM(Invoice.Total) or SUM(InvoiceLine.UnitPrice * InvoiceLine.Quantity)",
+    "Top Customer": "Customer ranked by total invoice spend (SUM(Invoice.Total) DESC)",
+    "Active Customer": "Customer with at least 1 invoice in the dataset",
+    "Average Order Value (AOV)": "AVG(Invoice.Total)",
+    "Track Sales Revenue": "SUM(InvoiceLine.UnitPrice * InvoiceLine.Quantity)"
+  },
+  "ecommerce": {
+    "Net Revenue": "SUM(orders.total_amount) WHERE orders.status = 'completed' (excludes cancelled and refunded orders)",
+    "Gross Revenue": "SUM(orders.total_amount) across all orders regardless of status",
+    "Product Revenue": "SUM(order_items.quantity * order_items.unit_price * (1 - order_items.discount_pct)) joined to orders WHERE orders.status = 'completed'",
+    "Top Customer": "Customer ranked by net revenue (SUM(orders.total_amount) WHERE status = 'completed' DESC)",
+    "Cancellation Rate": "COUNT(CASE WHEN status = 'cancelled' THEN 1 END) * 100.0 / COUNT(*)",
+    "Profit Margin": "SUM((order_items.unit_price * (1 - order_items.discount_pct) - products.cost_price) * order_items.quantity) WHERE orders.status = 'completed'"
+  },
+  "csv_ee1cf04251": {
+    "Net Revenue": "Total sales revenue after subtracting discounts, returns, and freight costs."
+  }
+}
