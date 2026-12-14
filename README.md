@@ -5,7 +5,7 @@
     A self-verifying, read-only AI Data Analyst that turns plain English into safe SQL, explains every insight with exact math, lets you inspect and edit table relationships, and scores every answer for trust.
   </p>
   <p>
-    <a href="https://YOUR-APP-NAME.streamlit.app"><strong>🚀 Try the Live App</strong></a>
+    <a href="https://queryosity-ai-analyst-prayagmaru.streamlit.app/"><strong>🚀Try the Live App</strong></a>
     &nbsp;·&nbsp;
     <a href="#system-architecture">Architecture</a>
     &nbsp;·&nbsp;
